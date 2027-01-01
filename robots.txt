@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sadiqlab.github.io/sitemap.xml
