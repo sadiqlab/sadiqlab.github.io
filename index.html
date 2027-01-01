@@ -20,19 +20,19 @@
 </script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#headline">Skip to content</a>
 <header class="site-header">
   <div class="wrap mast">
     <a class="brand" href="#main">Muhammad Tariq Sadiq</a>
     <nav aria-label="Main navigation"><a href="#leadership">Leadership</a><a href="#teaching">Teaching</a><a href="#research">Research</a><a href="#engagement">Engagement</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
-<main id="main" tabindex="-1">
+<main id="main">
   <section class="hero" aria-labelledby="headline">
     <div class="wrap hero-grid">
       <div>
         <p class="eyebrow">Lecturer · University of Essex</p>
-        <h1 id="headline">Engineering intelligent systems. Building academic programmes. Advancing trustworthy AI.</h1>
+        <h1 id="headline" tabindex="-1">Engineering intelligent systems. Building academic programmes. Advancing trustworthy AI.</h1>
         <p class="hero-intro">I work across mechatronics, robotics, control and computing. I develop engineering curricula and build research software that makes signal-processing decisions inspectable.</p>
         <div class="actions"><a class="button primary" href="#leadership">Engineering leadership</a><a class="button" href="https://tariqbrighton-rgb.github.io/tsgcewd/">Royal Society project</a><a class="button" href="#contact">Get in touch</a></div>
       </div>
@@ -52,7 +52,7 @@
       <h2>Engineering and academic leadership</h2>
       <p class="lede">As Lecturer in Robotics, Automation and Control, I led assigned development work with colleagues on new and renewed engineering provision.</p>
       <div class="cards">
-        <article><h3>Robotics and Mechatronics</h3><p>The new BEng/MEng provision needed a course structure that integrated sensing, control and robotics. I developed assigned elements of the course diagrams and programme specification and worked with colleagues on validation documentation. The outputs gave the course team a structure for reviewing progression and aligning modules.</p></article>
+        <article><h3>Robotics and Mechatronics</h3><p>The new BEng/MEng provision needed a course structure that integrated sensing, control and robotics. I developed assigned elements of the course diagrams and programme specification and worked with colleagues on validation documentation. The outputs gave the course team a structure for reviewing progression and aligning modules.</p><p>Brighton’s published <a href="https://www.brighton.ac.uk/courses/study/robotics-and-mechatronics-engineering-beng-hons.aspx">BEng course</a> and <a href="https://www.brighton.ac.uk/courses/study/robotics-and-mechatronics-engineering-meng.aspx">MEng course</a> show how design projects, laboratory work and control are organised across the two awards.</p></article>
         <article><h3>Electronic and Communication Engineering</h3><p>I led assigned work to renew Electronics and Computer Engineering, proposing revised modules and helping prepare the course-change documentation with colleagues. The revised structure brought communications and contemporary electronics into the curriculum plan.</p></article>
         <article><h3>Level 7 curriculum design</h3><p>I independently developed <em>Mechatronics, Sensors, Actuators and Control</em> and <em>Robotics and Automation</em>. The designs linked Industry 4.0 topics to practical engineering work with sensors, actuators, robotic equipment and control.</p></article>
         <article><h3>Robotics and AI laboratory</h3><p>I helped make the laboratory operational, guided colleagues and students in equipment use, and prepared a robot-arm risk assessment. I integrated laboratory activity into Dynamics and Control and Engineering Design, including kinematics experiments that connected analysis with measured motion.</p></article>
@@ -65,7 +65,7 @@
       <h2>Teaching and educational innovation</h2>
       <p class="lede">My teaching spans undergraduate and postgraduate engineering and computing, with practical investigation, design and analysis built into the student experience.</p>
       <div class="cards">
-        <article><h3>Current teaching responsibilities</h3><p>At Essex I supervise <em>Introduction to Databases</em> (CE153), coordinating laboratory teaching, assessment and student support. I serve as second module supervisor for <em>Brain–Computer Interfaces and Peripheral Neural Interfaces</em> (CE246). My earlier Essex teaching includes <em>Control Theory and Practice</em> (CE269) and <em>Machine Learning</em> (CE326).</p><a href="https://www.essex.ac.uk/people/SADIQ68505/Muhammad-Sadiq">Current teaching on my Essex profile</a></article>
+        <article><h3>Current teaching responsibilities</h3><p>At Essex I supervise <em>Introduction to Databases</em> (CE153), coordinating laboratory teaching, assessment and student support. I serve as second module supervisor for <em>Brain–Computer Interfaces and Peripheral Neural Interfaces</em> (CE246). My earlier Essex teaching includes <em>Control Theory and Practice</em> (CE269) and <em>Machine Learning</em> (CE326).</p><p>The 2026/27 Essex module directory lists the roles and coursework. <a href="https://www1.essex.ac.uk/modules/default.aspx?campus=CO&amp;coursecode=CE153&amp;level=4&amp;period=AU&amp;year=26">CE153</a> uses SQL laboratories and progress tests. <a href="https://www1.essex.ac.uk/modules/default.aspx?campus=CO&amp;coursecode=CE246&amp;level=5&amp;period=SP&amp;year=26">CE246</a> includes practical work on neural-data classification and building a basic brain–computer interface.</p></article>
         <article><h3>Engineering teaching and laboratory design</h3><p>At Brighton I led <em>Engineering Design</em> (XE521) and developed two Level 7 modules in robotics and mechatronics. In <em>Dynamics and Control</em> (ME547), students investigated robot-arm kinematics and positioning in practical exercises. My wider teaching includes electronics, instrumentation, embedded systems and engineering programming.</p></article>
         <article><h3>Projects, assessment and supervision</h3><p>I use worked mathematical examples, simulation and laboratory projects to connect theory with measured behaviour. I align assessment with learning outcomes, use formative feedback and support independent study with recorded and online materials. I supervise MSc and doctoral research and have supported individual and team design work. Industry-linked MSc projects with Paxton brought employer problems into project supervision.</p><p>In July 2022, Pakistan’s Higher Education Commission recognised me as an approved PhD supervisor in Engineering &amp; Technology for a three-year term.</p></article>
       </div>
@@ -83,16 +83,23 @@
         <div><p class="eyebrow">Royal Society International Exchanges</p><h3>Inspectable multichannel signal decomposition</h3></div>
         <div><p>TS-GC-EWD learns shared frequency bands from multichannel training signals. Its MATLAB, Python and JavaScript implementations expose the evidence and fallback decisions behind the partition. The project uses motor-imagery EEG to evaluate structural recovery and investigate a 24 Hz resampling artefact.</p><div class="actions"><a class="button primary" href="https://tariqbrighton-rgb.github.io/tsgcewd/">Explore the project</a><a class="button" href="https://github.com/tariqbrighton-rgb/TS-GC-EWD">Code and results</a></div></div>
       </div>
+      <div class="feature" id="verification">
+        <h3>Reproduce and inspect the software</h3>
+        <div>
+          <p>The <a href="https://github.com/tariqbrighton-rgb/TS-GC-EWD#readme">software documentation</a> gives instructions for running the examples and verification checks. A <a href="https://github.com/tariqbrighton-rgb/TS-GC-EWD/actions/runs/53157863847">public verification run</a> passed on Ubuntu and Windows. The checks compare Python and JavaScript running in Chromium against stored MATLAB reference outputs.</p>
+          <p>Use the <a href="https://doi.org/10.5281/zenodo.25753721">versioned software archive</a> to cite the software. The <a href="https://doi.org/10.5281/zenodo.24555865">first-version preprint</a> describes the earlier evaluation. The revised manuscript is under review.</p>
+        </div>
+      </div>
       <div id="publications" class="split">
         <h3>Selected peer-reviewed publications</h3>
         <ul class="link-list">
           <li><a href="https://doi.org/10.1177/1729881419887291">Flexible Model Predictive Control for Robust Humanoid Gait Generation</a><span>International Journal of Advanced Robotic Systems · 2020 · feedback gait generation and disturbance rejection</span></li>
+          <li><a href="https://doi.org/10.1016/j.measurement.2025.117737">Machine learning for bearing fault classification in DC power networks</a><span>Measurement · 2025 · co-authored study combining signal decomposition, feature selection and classifier tuning for condition monitoring</span></li>
           <li><a href="https://doi.org/10.1109/tetci.2022.3147030">Motor Imagery BCI Classification Based on Multivariate Variational Mode Decomposition</a><span>IEEE Transactions on Emerging Topics in Computational Intelligence · 2022</span></li>
           <li><a href="https://doi.org/10.1109/tai.2021.3097307">Toward the Development of Versatile Brain–Computer Interfaces</a><span>IEEE Transactions on Artificial Intelligence · 2021</span></li>
           <li><a href="https://doi.org/10.1038/s41597-025-06147-6">A Multi-Paradigm EEG Dataset for Studying Upper Limb Rehabilitation Exercises</a><span>Scientific Data · 2025 · open dataset</span></li>
         </ul>
       </div>
-      <p>TS-GC-EWD research outputs include a <a href="https://doi.org/10.5281/zenodo.24555865">first-version preprint</a> and a <a href="https://doi.org/10.5281/zenodo.25753721">versioned software archive</a>. The revised manuscript is under review.</p>
     </div>
   </section>
   <section id="engagement" class="section section-light">
